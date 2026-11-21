@@ -2,6 +2,8 @@
 
 # Explorer
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/explorer&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/explorer&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/explorer&ref=main&action=deploy)
+
 Single-binary Lux explorer: chain indexer, GraphQL engine, and SPA frontend
 in one Go process. Imports [`luxfi/indexer`](https://github.com/luxfi/indexer)
 and [`luxfi/graph`](https://github.com/luxfi/graph) as libraries; embeds the
