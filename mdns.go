@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/mdns"
+	"lux.network/mdns"
 )
 
 // daemonService maps mDNS service types to their daemon info.

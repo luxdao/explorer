@@ -236,7 +236,7 @@ func (s *StatsService) Mount(mux *http.ServeMux) {
 	mux.HandleFunc("GET /v1/pages/contracts", s.handlePagesContracts)
 }
 
-// ---- Wire shapes (match @luxfi/stats-types) ----
+// ---- Wire shapes (match @luxdao/stats-types) ----
 
 type statsCounter struct {
 	ID          string `json:"id"`

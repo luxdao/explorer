@@ -102,7 +102,7 @@ type GraphSettings struct {
 
 // Subgraph mounts a single named GraphQL schema under
 // /v1/graph/{chain-slug}/{subgraph-name}/. Schema is either a built-in name
-// understood by github.com/luxfi/graph/engine.LoadBuiltin (amm, uniswap-v2,
+// understood by lux.network/graph/engine.LoadBuiltin (amm, uniswap-v2,
 // uniswap-v3, uniswap-v4, securities, fhe, etc.) or a path to a .graphql file.
 type Subgraph struct {
 	Name    string `yaml:"name"    json:"name"`

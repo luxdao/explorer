@@ -2,19 +2,19 @@
 
 # Explorer
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/explorer&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/explorer&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/explorer&ref=main&action=deploy)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/explorer&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/explorer&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/explorer&ref=main&action=deploy)
 
 Single-binary Lux explorer: chain indexer, GraphQL engine, and SPA frontend
-in one Go process. Imports [`luxfi/indexer`](https://github.com/luxfi/indexer)
-and [`luxfi/graph`](https://github.com/luxfi/graph) as libraries; embeds the
-[`luxfi/explore`](https://github.com/luxfi/explore) Next.js build via
+in one Go process. Imports [`lux.network/indexer`](https://github.com/luxdao/indexer)
+and [`lux.network/graph`](https://github.com/luxdao/graph) as libraries; embeds the
+[`lux.network/explore`](https://github.com/luxdao/explore) Next.js build via
 `go:embed`.
 
 ```
-ghcr.io/luxfi/explorer
-  -> indexes one or more EVM chains  (luxfi/indexer)
-  -> exposes per-chain GraphQL       (luxfi/graph)
-  -> serves embedded SPA + REST API  (luxfi/explore)
+oci.hanzo.ai/luxdao/explorer
+  -> indexes one or more EVM chains  (lux.network/indexer)
+  -> exposes per-chain GraphQL       (lux.network/graph)
+  -> serves embedded SPA + REST API  (lux.network/explore)
 ```
 
 ## Routes
@@ -39,7 +39,7 @@ ghcr.io/luxfi/explorer
 docker run -p 8090:8090 \
   -v $(pwd)/chains.example.yaml:/etc/explorer/chains.yaml:ro \
   -v explorer-data:/data \
-  ghcr.io/luxfi/explorer:latest \
+  oci.hanzo.ai/luxdao/explorer:latest \
   --config /etc/explorer/chains.yaml
 ```
 
@@ -148,7 +148,7 @@ tracked chain. mDNS-sourced chains never override config-sourced entries.
 
 Each chain (and each subgraph) owns an isolated SQLite + KV store. WAL is
 optionally streamed to S3 with PQ encryption when `REPLICATE_S3_ENDPOINT`
-is set -- see `luxfi/indexer/daemon`.
+is set -- see `lux.network/indexer/daemon`.
 
 ## Local Build
 
@@ -174,6 +174,6 @@ curl -X POST http://localhost:8090/v1/graph/cchain/amm/graphql \
 
 ## Related
 
-- [`luxfi/indexer`](https://github.com/luxfi/indexer) -- chain indexer library
-- [`luxfi/graph`](https://github.com/luxfi/graph) -- per-chain GraphQL library
-- [`luxfi/explore`](https://github.com/luxfi/explore) -- Next.js SPA
+- [`lux.network/indexer`](https://github.com/luxdao/indexer) -- chain indexer library
+- [`lux.network/graph`](https://github.com/luxdao/graph) -- per-chain GraphQL library
+- [`lux.network/explore`](https://github.com/luxdao/explore) -- Next.js SPA

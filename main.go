@@ -1,6 +1,6 @@
 // Package main is the unified Lux explorer: a single Go binary that embeds
-// the SPA, indexes one or more chains via github.com/luxfi/indexer, runs a
-// per-chain GraphQL engine via github.com/luxfi/graph, and exposes the
+// the SPA, indexes one or more chains via lux.network/indexer, runs a
+// per-chain GraphQL engine via lux.network/graph, and exposes the
 // admin/realtime API and frontend assets on one HTTP listener.
 //
 // Build: go build -o explorer .

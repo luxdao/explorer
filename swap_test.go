@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/graph/engine"
+	"lux.network/graph/engine"
 )
 
 // The swap form calls /v1/quote, not /v1/graph/cchain/amm/quote. These tests

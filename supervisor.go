@@ -23,15 +23,15 @@ import (
 	// hanzoai/replicate — two packages under one name is a panic in init.
 	_ "github.com/hanzoai/csqlite"
 
-	"github.com/luxfi/graph/engine"
-	graphidx "github.com/luxfi/graph/indexer"
-	graphstor "github.com/luxfi/graph/storage"
+	"lux.network/graph/engine"
+	graphidx "lux.network/graph/indexer"
+	graphstor "lux.network/graph/storage"
 
-	"github.com/luxfi/indexer/chain"
-	"github.com/luxfi/indexer/evm"
-	"github.com/luxfi/indexer/explorer"
-	"github.com/luxfi/indexer/platform"
-	idxstor "github.com/luxfi/indexer/storage"
+	"lux.network/indexer/chain"
+	"lux.network/indexer/evm"
+	"lux.network/indexer/explorer"
+	"lux.network/indexer/platform"
+	idxstor "lux.network/indexer/storage"
 )
 
 // ChainSupervisor owns the per-chain indexer + graph goroutines plus the

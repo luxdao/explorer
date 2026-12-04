@@ -4,19 +4,19 @@
 # blockscout-compat REST), /health, /envs.js, and per-host brand SVGs.
 # Every other path returns 404 and the IngressRoute routes it to the
 # per-brand Blockscout FE Deployment (ghcr.io/{brand-org}/explore-{env}).
-# Built from luxfi/explore via Dockerfile.branded — see ~/work/lux/explore.
+# Built from lux.network/explore via Dockerfile.branded — see ~/work/lux/explore.
 
 ARG GO_VERSION=1.27
 
 # ---- Stage 1: build the unified FE + indexer + graph binary ----
-# graph + indexer are consumed as Go modules pinned in go.mod (luxfi/graph
-# v1.2.3, luxfi/indexer v1.4.5), NOT cloned as siblings — explorer has no
+# graph + indexer are consumed as Go modules pinned in go.mod (lux.network/graph
+# v1.2.3, lux.network/indexer v1.4.5), NOT cloned as siblings — explorer has no
 # replace directive, so under -mod=mod the module cache is authoritative.
 FROM golang:${GO_VERSION}-alpine AS builder
 ARG VERSION=dev
 RUN apk add --no-cache gcc musl-dev sqlite-dev git
 
-# luxfi/* is public: it resolves through the module proxy, which serves each
+# lux.network/* is public: it resolves through the module proxy, which serves each
 # version immutably, and verifies against the checksum database under the h1:
 # hashes in go.sum — so a tag that moves upstream cannot change the bytes this
 # build compiles. GOPRIVATE names only the namespace that is actually private;
